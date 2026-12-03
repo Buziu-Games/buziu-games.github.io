@@ -4,22 +4,99 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Buziu Games</title>
-  <meta name="description" content="Buziu Games makes casual puzzle games for mobile.">
+  <meta name="description" content="Buziu Games makes casual puzzle games for mobile. The first one, Pencil Pileup, is coming to Google Play.">
+  <link rel="canonical" href="https://buziu.games/">
+  <meta name="theme-color" content="#0c0d11">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Buziu Games">
+  <meta property="og:title" content="Buziu Games">
+  <meta property="og:description" content="Casual puzzle games for mobile. The first one, Pencil Pileup, is coming to Google Play.">
+  <meta property="og:url" content="https://buziu.games/">
+  <meta property="og:image" content="https://buziu.games/pencil-pileup/assets/banner.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/favicon-192.png">
+  <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body class="home">
+  <header class="home-top">
+    <span class="home-brand">Buziu Games</span>
+    <a href="mailto:support@buziu.games">support@buziu.games</a>
+  </header>
+
   <main>
-    <h1>Buziu Games</h1>
-    <p class="lead">We make casual puzzle games for mobile.</p>
+    <section class="home-hero">
+      <div class="home-copy">
+        <p class="home-kicker">Independent mobile games</p>
+        <h1>Casual puzzles<br>with a <em>twist</em>.</h1>
+        <p class="home-sub">Buziu Games makes casual puzzle games for mobile. The first one, <a href="/pencil-pileup/">Pencil Pileup</a>, is coming to Google Play.</p>
+      </div>
+      <a class="home-art" href="/pencil-pileup/" aria-label="Pencil Pileup">
+        <span class="home-glow" aria-hidden="true"></span>
+        <span class="home-card">
+          <img class="home-icon" src="/pencil-pileup/assets/icon-768.jpg" alt="Pencil Pileup app icon" width="768" height="768">
+          <span class="home-sheen" aria-hidden="true"></span>
+        </span>
+      </a>
+    </section>
 
-    <h2>Games</h2>
-    <ul>
-      <li>Pencil Pileup · <a href="/pencil-pileup/privacy/">Privacy policy</a></li>
-    </ul>
-
-    <h2>Contact</h2>
-    <p><a href="mailto:support@buziu.games">support@buziu.games</a></p>
+    <section class="home-games" aria-labelledby="games">
+      <h2 id="games">Games</h2>
+      <a class="home-row" href="/pencil-pileup/">
+        <span class="n">01</span>
+        <img src="/pencil-pileup/assets/icon-128.jpg" alt="" width="128" height="128">
+        <span class="t">Pencil Pileup</span>
+        <span class="g">Jam puzzle · Android</span>
+        <span class="s">Coming soon</span>
+        <span class="l">Open <b aria-hidden="true">→</b></span>
+      </a>
+      <div class="home-row next">
+        <span class="n">02</span>
+        <span class="ph" aria-hidden="true"></span>
+        <span class="t">Untitled</span>
+        <span class="g">In development</span>
+        <span class="s">—</span>
+        <span class="l"></span>
+      </div>
+    </section>
   </main>
-  <footer>© 2026 Buziu Games</footer>
+
+  <footer class="home-foot">
+    <div class="home-links">
+      <a href="/pencil-pileup/privacy/">Pencil Pileup privacy policy</a>
+      <a href="mailto:support@buziu.games">support@buziu.games</a>
+      <span>© 2026 Buziu Games</span>
+    </div>
+    <div class="home-word" aria-hidden="true">buziu</div>
+  </footer>
+
+  <script>
+    // The icon tilts after the pointer; a click on the game's row flies that row's icon to the game page.
+    (function () {
+      var art = document.querySelector('.home-art'), card = art.querySelector('.home-card'), hero = art.querySelector('.home-icon');
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        art.addEventListener('pointermove', function (e) {
+          if (e.pointerType !== 'mouse') return;
+          var r = art.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+          card.classList.add('live');
+          card.style.transform = 'rotateY(' + (x * 26) + 'deg) rotateX(' + (-y * 26) + 'deg)';
+          card.style.setProperty('--sx', (50 + x * 90) + '%');
+        });
+        art.addEventListener('pointerleave', function () { card.classList.remove('live'); card.style.transform = ''; });
+      }
+      var row = document.querySelector('a.home-row');
+      row.addEventListener('click', function () {
+        hero.style.viewTransitionName = 'none';
+        row.querySelector('img').style.viewTransitionName = 'pencil-pileup-icon';
+      });
+      addEventListener('pageshow', function () {
+        hero.style.viewTransitionName = '';
+        row.querySelector('img').style.viewTransitionName = '';
+      });
+    })();
+  </script>
 </body>
 </html>
