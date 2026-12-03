@@ -1,9 +1,9 @@
-// PROTOTYPE: the floating variant bar. Shows only on localhost and file://, never on buziu.games; ?shot hides it.
+// PROTOTYPE: the floating variant bar. Never on buziu.games (or its github.io host); ?shot hides it.
 (function () {
   var V = [['0', 'Сейчас'], ['A', 'Витрина игры'], ['B', 'Бенто: студия'], ['C', 'Тетрадь на столе'], ['D', 'Ночь: крупный шрифт'], ['E', 'Студия → витрина игры']];
   var html = document.documentElement, params = new URLSearchParams(location.search);
-  var local = location.protocol === 'file:' || /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
-  if (!local || params.has('shot')) return;
+  var live = /(^|\.)buziu\.games$|^buziu-games\.github\.io$/.test(location.hostname);
+  if (live || params.has('shot')) return;
   var i = Math.max(0, V.findIndex(function (v) { return v[0] === html.dataset.v; }));
   var bar = document.createElement('nav'); bar.id = 'proto-switcher';
   bar.innerHTML = '<button type="button" aria-label="Previous variant">←</button><span></span><button type="button" aria-label="Next variant">→</button>';
@@ -11,7 +11,7 @@
   function render() { label.textContent = V[i][0] + ' · ' + V[i][1] + '  (' + (i + 1) + '/' + V.length + ')'; }
   function go(d) {
     i = (i + d + V.length) % V.length; html.dataset.v = V[i][0];
-    params.set('variant', V[i][0]); history.replaceState(null, '', '?' + params.toString());
+    params.set('variant', V[i][0]); try { history.replaceState(null, '', '?' + params.toString()); } catch (e) {}
     render(); window.scrollTo(0, 0); document.dispatchEvent(new CustomEvent('variant', { detail: V[i][0] }));
   }
   bar.firstChild.addEventListener('click', function () { go(-1); });

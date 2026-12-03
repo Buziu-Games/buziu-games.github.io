@@ -3,7 +3,7 @@
   PROTOTYPE, throwaway: branch prototype/site-redesign, never merge into main.
   Question: what should the buziu.games home page look like with the app icon on it?
   Renderings of the existing / route, switchable via ?variant= (0 = the page as it is now, A-E = new looks)
-  and the floating bar at the bottom (or the ← → keys). The bar shows only on localhost and file://.
+  and the floating bar at the bottom (or the ← → keys). The bar never shows on buziu.games.
   E (the default) is the studio home of D whose game opens its own page, pencil-pileup/index.html (the look of A).
   Run: `python3 -m http.server 8765` here and go to http://localhost:8765/ (the icon's flight between the pages,
   a cross-document view transition, needs http; the rest also works from file://)
@@ -12,7 +12,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Buziu Games</title>
+  <title>Buziu Games prototype</title>
   <meta name="description" content="Buziu Games makes casual puzzle games for mobile.">
   <link rel="icon" href="prototype/img/icon.jpg">
   <link rel="apple-touch-icon" href="prototype/img/icon.jpg">
@@ -58,7 +58,7 @@
     <p class="lead">We make casual puzzle games for mobile.</p>
     <h2>Games</h2>
     <ul>
-      <li>Pencil Pileup · <a href="pencil-pileup/privacy/">Privacy policy</a></li>
+      <li>Pencil Pileup · <a href="https://buziu.games/pencil-pileup/privacy/">Privacy policy</a></li>
     </ul>
     <h2>Contact</h2>
     <p><a href="mailto:support@buziu.games">support@buziu.games</a></p>
@@ -99,7 +99,7 @@
     </div>
     <nav>
       <a href="mailto:support@buziu.games">support@buziu.games</a>
-      <a href="pencil-pileup/privacy/">Privacy policy</a>
+      <a href="https://buziu.games/pencil-pileup/privacy/">Privacy policy</a>
       <span>© 2026</span>
     </nav>
   </footer>
@@ -148,7 +148,7 @@
       <span class="b-label">Say hi</span>
       <p>support@buziu.games <span aria-hidden="true">↗</span></p>
     </a>
-    <a class="b-tile b-privacy" href="pencil-pileup/privacy/">
+    <a class="b-tile b-privacy" href="https://buziu.games/pencil-pileup/privacy/">
       <span class="b-label">Privacy</span>
       <p>Pencil Pileup privacy policy <span aria-hidden="true">→</span></p>
     </a>
@@ -178,7 +178,7 @@
     </div>
     <div class="c-row">
       <a class="c-round" href="mailto:support@buziu.games"><span class="ico">✉</span>support@buziu.games</a>
-      <a class="c-round" href="pencil-pileup/privacy/"><span class="ico">i</span>Privacy policy</a>
+      <a class="c-round" href="https://buziu.games/pencil-pileup/privacy/"><span class="ico">i</span>Privacy policy</a>
     </div>
   </div>
   <footer class="c-foot">© 2026 Buziu Games · casual puzzle games for mobile</footer>
@@ -214,7 +214,7 @@
       <span class="t">Pencil Pileup</span>
       <span class="g">Jam puzzle · Android</span>
       <span class="s">Coming soon</span>
-      <a class="l" href="pencil-pileup/privacy/">Privacy ↗</a>
+      <a class="l" href="https://buziu.games/pencil-pileup/privacy/">Privacy ↗</a>
     </div>
     <div class="d-row dim">
       <span class="n">02</span>
@@ -228,7 +228,7 @@
 
   <footer class="d-foot">
     <div class="d-links">
-      <a href="pencil-pileup/privacy/">Pencil Pileup privacy policy</a>
+      <a href="https://buziu.games/pencil-pileup/privacy/">Pencil Pileup privacy policy</a>
       <a href="mailto:support@buziu.games">support@buziu.games</a>
       <span>© 2026</span>
     </div>
@@ -247,9 +247,9 @@
     <div class="d-copy">
       <p class="d-kicker">Independent mobile games</p>
       <h1>Casual puzzles<br>with a <em>twist</em>.</h1>
-      <p class="d-sub">Buziu Games makes casual puzzle games for mobile. The first one, <a href="pencil-pileup/">Pencil Pileup</a>, is coming to Google Play.</p>
+      <p class="d-sub">Buziu Games makes casual puzzle games for mobile. The first one, <a href="pencil-pileup/index.html">Pencil Pileup</a>, is coming to Google Play.</p>
     </div>
-    <a class="d-art" href="pencil-pileup/" aria-label="Pencil Pileup">
+    <a class="d-art" href="pencil-pileup/index.html" aria-label="Pencil Pileup">
       <div class="d-glow" aria-hidden="true"></div>
       <div class="d-card">
         <img class="e-hero-icon" src="prototype/img/icon.jpg" alt="Pencil Pileup app icon" width="1024" height="1024">
@@ -260,7 +260,7 @@
 
   <section class="d-games">
     <h2>Games</h2>
-    <a class="d-row e-game" href="pencil-pileup/">
+    <a class="d-row e-game" href="pencil-pileup/index.html">
       <span class="n">01</span>
       <img src="prototype/img/icon.jpg" alt="" width="1024" height="1024">
       <span class="t">Pencil Pileup</span>
@@ -280,7 +280,7 @@
 
   <footer class="d-foot">
     <div class="d-links">
-      <a href="pencil-pileup/privacy/">Pencil Pileup privacy policy</a>
+      <a href="https://buziu.games/pencil-pileup/privacy/">Pencil Pileup privacy policy</a>
       <a href="mailto:support@buziu.games">support@buziu.games</a>
       <span>© 2026</span>
     </div>
