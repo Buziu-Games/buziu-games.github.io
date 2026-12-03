@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pencil Pileup · Buziu Games</title>
+  <meta name="description" content="Clear a pencil jam to color pixel art. Long pencils color more but clog the cup. A puzzle game for Android by Buziu Games.">
+  <link rel="canonical" href="https://buziu.games/pencil-pileup/">
+  <meta name="theme-color" content="#f47b20">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Buziu Games">
+  <meta property="og:title" content="Pencil Pileup">
+  <meta property="og:description" content="Clear a pencil jam to color pixel art. Long pencils color more but clog the cup.">
+  <meta property="og:url" content="https://buziu.games/pencil-pileup/">
+  <meta property="og:image" content="https://buziu.games/pencil-pileup/assets/banner.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/favicon-192.png">
+  <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/fredoka-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/fredoka-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="game">
+  <!-- The game's logo as the game draws it (art/elements.mjs, title(), in the game's repo): white Fredoka 700 with a
+       #c8620e edge, a lower copy of the edge and a soft warm shadow. One line, and two for narrow screens. -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <filter id="soft-shadow" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="5"/></filter>
+      <symbol id="logo-one-line" viewBox="-480 -78 960 176">
+        <g font-family="Fredoka" font-weight="700" font-size="120" text-anchor="middle" stroke-linejoin="round">
+          <text x="0" y="62.4" fill="#7a4a20" opacity=".3" stroke="#7a4a20" stroke-width="19.2" filter="url(#soft-shadow)">Pencil Pileup</text>
+          <text x="0" y="51.6" fill="#c8620e" stroke="#c8620e" stroke-width="16.8">Pencil Pileup</text>
+          <text x="0" y="43.2" fill="#fff" stroke="#c8620e" stroke-width="16.8" paint-order="stroke">Pencil Pileup</text>
+        </g>
+      </symbol>
+      <symbol id="logo-two-lines" viewBox="-280 -122 560 300">
+        <g font-family="Fredoka" font-weight="700" font-size="120" text-anchor="middle" stroke-linejoin="round">
+          <text x="0" y="0.4" fill="#7a4a20" opacity=".3" stroke="#7a4a20" stroke-width="19.2" filter="url(#soft-shadow)">Pencil</text>
+          <text x="0" y="-10.4" fill="#c8620e" stroke="#c8620e" stroke-width="16.8">Pencil</text>
+          <text x="0" y="-18.8" fill="#fff" stroke="#c8620e" stroke-width="16.8" paint-order="stroke">Pencil</text>
+          <text x="0" y="136.4" fill="#7a4a20" opacity=".3" stroke="#7a4a20" stroke-width="19.2" filter="url(#soft-shadow)">Pileup</text>
+          <text x="0" y="125.6" fill="#c8620e" stroke="#c8620e" stroke-width="16.8">Pileup</text>
+          <text x="0" y="117.2" fill="#fff" stroke="#c8620e" stroke-width="16.8" paint-order="stroke">Pileup</text>
+        </g>
+      </symbol>
+    </defs>
+  </svg>
+
+  <main>
+    <section class="game-hero">
+      <header class="game-top">
+        <a class="game-back" href="/">← Buziu Games</a>
+        <a class="game-contact" href="mailto:support@buziu.games">Contact</a>
+      </header>
+      <img class="game-icon" src="/pencil-pileup/assets/icon-768.jpg" alt="Pencil Pileup app icon" width="768" height="768">
+      <h1 class="game-logo" aria-label="Pencil Pileup">
+        <svg class="one" aria-hidden="true"><use href="#logo-one-line"/></svg>
+        <svg class="two" aria-hidden="true"><use href="#logo-two-lines"/></svg>
+      </h1>
+      <p class="game-lead">Clear a pencil jam to color pixel art.<br>Long pencils color more but clog the cup.</p>
+      <p class="game-soon">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z" fill="currentColor"/></svg>
+        <span><small>Coming soon on</small>Google Play</span>
+      </p>
+      <p class="game-tags"><span>Jam puzzle</span><span>Pixel art</span><span>Android</span></p>
+    </section>
+
+    <section class="game-shots" aria-label="Screenshots">
+      <figure><div class="phone"><img src="/pencil-pileup/assets/screen-1.jpg" alt="A level at its start: a jam of pencils under the picture" width="540" height="1200" loading="lazy"></div><figcaption>Tap a pencil with a clear path</figcaption></figure>
+      <figure class="mid"><div class="phone"><img src="/pencil-pileup/assets/screen-2.jpg" alt="A peacock half colored, pencils waiting in the cup" width="540" height="1200"></div><figcaption>It colors the cells of its color</figcaption></figure>
+      <figure><div class="phone"><img src="/pencil-pileup/assets/screen-3.jpg" alt="A finished lighthouse on the Level complete screen" width="540" height="1200" loading="lazy"></div><figcaption>Finish every pixel picture</figcaption></figure>
+    </section>
+  </main>
+
+  <footer class="game-foot">
+    <div class="game-studio">
+      <strong>Pencil Pileup</strong>
+      <span>A puzzle game by <a href="/">Buziu Games</a>.</span>
+    </div>
+    <nav aria-label="Links">
+      <a href="mailto:support@buziu.games">support@buziu.games</a>
+      <a href="/pencil-pileup/privacy/">Privacy policy</a>
+      <span>© 2026</span>
+    </nav>
+  </footer>
+</body>
+</html>
