@@ -1,6 +1,6 @@
 // PROTOTYPE: the floating variant bar. Shows only on localhost and file://, never on buziu.games; ?shot hides it.
 (function () {
-  var V = [['0', 'Сейчас'], ['A', 'Витрина игры'], ['B', 'Бенто: студия'], ['C', 'Тетрадь на столе'], ['D', 'Ночь: крупный шрифт']];
+  var V = [['0', 'Сейчас'], ['A', 'Витрина игры'], ['B', 'Бенто: студия'], ['C', 'Тетрадь на столе'], ['D', 'Ночь: крупный шрифт'], ['E', 'Студия → витрина игры']];
   var html = document.documentElement, params = new URLSearchParams(location.search);
   var local = location.protocol === 'file:' || /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
   if (!local || params.has('shot')) return;

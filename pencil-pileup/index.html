@@ -1,0 +1,80 @@
+<!doctype html>
+<!--
+  PROTOTYPE, throwaway: branch prototype/site-redesign, never merge into main.
+  The game's own page, buziu.games/pencil-pileup/, in the look of variant A; the studio home (variant E) links here.
+-->
+<html lang="en" data-v="A">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pencil Pileup · Buziu Games</title>
+  <meta name="description" content="Pencil Pileup: clear a pencil jam to color pixel art. A puzzle game for Android by Buziu Games.">
+  <link rel="icon" href="../prototype/img/icon.jpg">
+  <link rel="apple-touch-icon" href="../prototype/img/icon.jpg">
+  <link rel="stylesheet" href="../prototype/variants.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <filter id="softShadow" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="5"/></filter>
+    <symbol id="logo1" viewBox="-480 -78 960 176">
+      <g font-family="Fredoka" font-weight="700" font-size="120" text-anchor="middle" stroke-linejoin="round">
+        <text x="0" y="62.4" fill="#7a4a20" opacity=".3" stroke="#7a4a20" stroke-width="19.2" filter="url(#softShadow)">Pencil Pileup</text>
+        <text x="0" y="51.6" fill="#c8620e" stroke="#c8620e" stroke-width="16.8">Pencil Pileup</text>
+        <text x="0" y="43.2" fill="#fff" stroke="#c8620e" stroke-width="16.8" paint-order="stroke">Pencil Pileup</text>
+      </g>
+    </symbol>
+    <symbol id="logo2" viewBox="-280 -122 560 300">
+      <g font-family="Fredoka" font-weight="700" font-size="120" text-anchor="middle" stroke-linejoin="round">
+        <text x="0" y="0.4" fill="#7a4a20" opacity=".3" stroke="#7a4a20" stroke-width="19.2" filter="url(#softShadow)">Pencil</text>
+        <text x="0" y="-10.4" fill="#c8620e" stroke="#c8620e" stroke-width="16.8">Pencil</text>
+        <text x="0" y="-18.8" fill="#fff" stroke="#c8620e" stroke-width="16.8" paint-order="stroke">Pencil</text>
+        <text x="0" y="136.4" fill="#7a4a20" opacity=".3" stroke="#7a4a20" stroke-width="19.2" filter="url(#softShadow)">Pileup</text>
+        <text x="0" y="125.6" fill="#c8620e" stroke="#c8620e" stroke-width="16.8">Pileup</text>
+        <text x="0" y="117.2" fill="#fff" stroke="#c8620e" stroke-width="16.8" paint-order="stroke">Pileup</text>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="v vA">
+  <section class="a-hero">
+    <header class="a-top">
+      <a class="a-back" href="../">← Buziu Games</a>
+      <a href="mailto:support@buziu.games">Contact</a>
+    </header>
+    <img class="a-icon" src="../prototype/img/icon.jpg" alt="" width="1024" height="1024">
+    <h1 class="a-logo" aria-label="Pencil Pileup">
+      <svg class="one" role="img" aria-hidden="true"><use href="#logo1"/></svg>
+      <svg class="two" role="img" aria-hidden="true"><use href="#logo2"/></svg>
+    </h1>
+    <p class="a-lead">Clear a pencil jam to color pixel art.<br>Long pencils color more but clog the cup.</p>
+    <a class="a-play" href="#" aria-disabled="true">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z" fill="currentColor"/></svg>
+      <span><small>Coming soon on</small>Google Play</span>
+    </a>
+    <p class="a-tags"><span>Jam puzzle</span><span>Pixel art</span><span>Android</span></p>
+  </section>
+
+  <section class="a-shots" aria-label="Screenshots">
+    <figure><div class="phone"><img src="../prototype/img/screen-9x16.jpg" alt=""></div><figcaption>Tap a pencil with a clear path</figcaption></figure>
+    <figure class="mid"><div class="phone"><img src="../prototype/img/screen-20x9.jpg" alt=""></div><figcaption>It colors the cells of its color</figcaption></figure>
+    <figure><div class="phone"><img src="../prototype/img/big-level-20x9.jpg" alt=""></div><figcaption>Finish every pixel picture</figcaption></figure>
+  </section>
+
+  <footer class="a-foot">
+    <div class="a-studio">
+      <strong>Pencil Pileup</strong>
+      <span>A puzzle game by <a href="../">Buziu Games</a>.</span>
+    </div>
+    <nav>
+      <a href="mailto:support@buziu.games">support@buziu.games</a>
+      <a href="privacy/">Privacy policy</a>
+      <span>© 2026</span>
+    </nav>
+  </footer>
+</div>
+
+</body>
+</html>

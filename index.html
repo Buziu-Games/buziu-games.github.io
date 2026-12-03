@@ -2,9 +2,11 @@
 <!--
   PROTOTYPE, throwaway: branch prototype/site-redesign, never merge into main.
   Question: what should the buziu.games home page look like with the app icon on it?
-  Five renderings of the existing / route, switchable via ?variant= (0 = the page as it is now, A-D = new looks)
+  Renderings of the existing / route, switchable via ?variant= (0 = the page as it is now, A-E = new looks)
   and the floating bar at the bottom (or the ← → keys). The bar shows only on localhost and file://.
-  Run: open this file in a browser, or `python3 -m http.server 8000` here and go to http://localhost:8000/?variant=A
+  E (the default) is the studio home of D whose game opens its own page, pencil-pileup/index.html (the look of A).
+  Run: `python3 -m http.server 8765` here and go to http://localhost:8765/ (the icon's flight between the pages,
+  a cross-document view transition, needs http; the rest also works from file://)
 -->
 <html lang="en">
 <head>
@@ -17,7 +19,7 @@
   <script>
     (function () {
       var v = new URLSearchParams(location.search).get('variant');
-      document.documentElement.dataset.v = /^(0|A|B|C|D)$/.test(v || '') ? v : 'A';
+      document.documentElement.dataset.v = /^(0|A|B|C|D|E)$/.test(v || '') ? v : 'E';
     })();
   </script>
   <link rel="stylesheet" href="prototype/variants.css">
@@ -214,6 +216,58 @@
       <span class="s">Coming soon</span>
       <a class="l" href="pencil-pileup/privacy/">Privacy ↗</a>
     </div>
+    <div class="d-row dim">
+      <span class="n">02</span>
+      <span class="ph" aria-hidden="true"></span>
+      <span class="t">Untitled</span>
+      <span class="g">In development</span>
+      <span class="s">—</span>
+      <span class="l"></span>
+    </div>
+  </section>
+
+  <footer class="d-foot">
+    <div class="d-links">
+      <a href="pencil-pileup/privacy/">Pencil Pileup privacy policy</a>
+      <a href="mailto:support@buziu.games">support@buziu.games</a>
+      <span>© 2026</span>
+    </div>
+    <div class="d-huge" aria-hidden="true">buziu</div>
+  </footer>
+</div>
+
+<!-- ============ E: D's studio home; the game opens its own showcase page (A) at pencil-pileup/ ============ -->
+<div class="v vE">
+  <header class="d-top">
+    <span class="d-brand">Buziu Games</span>
+    <a href="mailto:support@buziu.games">support@buziu.games</a>
+  </header>
+
+  <section class="d-hero">
+    <div class="d-copy">
+      <p class="d-kicker">Independent mobile games</p>
+      <h1>Casual puzzles<br>with a <em>twist</em>.</h1>
+      <p class="d-sub">Buziu Games makes casual puzzle games for mobile. The first one, <a href="pencil-pileup/">Pencil Pileup</a>, is coming to Google Play.</p>
+    </div>
+    <a class="d-art" href="pencil-pileup/" aria-label="Pencil Pileup">
+      <div class="d-glow" aria-hidden="true"></div>
+      <div class="d-card">
+        <img class="e-hero-icon" src="prototype/img/icon.jpg" alt="Pencil Pileup app icon" width="1024" height="1024">
+        <span class="d-sheen" aria-hidden="true"></span>
+      </div>
+    </a>
+  </section>
+
+  <section class="d-games">
+    <h2>Games</h2>
+    <a class="d-row e-game" href="pencil-pileup/">
+      <span class="n">01</span>
+      <img src="prototype/img/icon.jpg" alt="" width="1024" height="1024">
+      <span class="t">Pencil Pileup</span>
+      <span class="g">Jam puzzle · Android</span>
+      <span class="s">Coming soon</span>
+      <span class="l">Open <b>→</b></span>
+    </a>
     <div class="d-row dim">
       <span class="n">02</span>
       <span class="ph" aria-hidden="true"></span>
