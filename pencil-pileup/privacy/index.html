@@ -10,22 +10,50 @@
 <body>
   <main>
     <h1>Pencil Pileup Privacy Policy</h1>
-    <p class="lead">Effective date: November 26, 2026</p>
+    <p class="lead">Effective date: December 3, 2026</p>
 
     <h2>Who we are</h2>
-    <p>Pencil Pileup is a puzzle game for Android. It is published on Google Play by Nastassia Batura, an individual developer based in Poland, under the developer name Buziu Games. In this policy, “we” means Nastassia Batura and the people who work on the game with her. If you have a question about this policy or about your data, write to <a href="mailto:support@buziu.games">support@buziu.games</a>.</p>
+    <p>Pencil Pileup is a puzzle game for Android. It is published on Google Play by Nastassia Batura, an individual developer based in Poland, under the developer name Buziu Games. In this policy, “we” means Nastassia Batura and the people who work on the game with her. Nastassia Batura decides what data the game sends and why, so under the GDPR she is the controller of that data. If you have a question about this policy or about your data, write to <a href="mailto:support@buziu.games">support@buziu.games</a>.</p>
 
     <h2>Summary</h2>
-    <p>Pencil Pileup does not collect or share any personal data. It has no accounts, no advertising and no analytics, and it never asks for your name, email address or location. The game does not send anything about you or your device to us or to anyone else.</p>
+    <p>Pencil Pileup has no accounts and no advertising, and it never asks for your name, email address or precise location. To fix crashes and to make the levels better, the game sends gameplay statistics and crash reports to Google Firebase, a service Google runs for us. They are tied to random identifiers of your installation of the game, not to your name. We do not sell your data and we do not use it for advertising. The game does not collect the advertising identifier of your device.</p>
 
     <h2>What the game stores on your device</h2>
-    <p>To work, the game keeps a few things on your device only:</p>
+    <p>To work, the game keeps these things on your device:</p>
     <ul>
       <li>your progress: the level you are on, how many tries a level has taken, your coins and boosters, and which tips you have already seen;</li>
       <li>your settings: whether sound and vibration are on;</li>
+      <li>the current game settings it received from us (see Firebase Remote Config below);</li>
+      <li>the random identifiers that Google Firebase creates for your installation of the game;</li>
       <li>a few technical values the game engine keeps for itself, such as a count of game sessions.</li>
     </ul>
-    <p>The game does not send this information anywhere. If backup is turned on for your device, Android may include it in the backup in your Google account, so that your progress comes back when you reinstall the game or move to a new phone. We cannot see that backup. To delete the information, clear the game’s data in your device settings or uninstall the game. A copy in your Google backup is managed in your device’s backup settings.</p>
+    <p>If backup is turned on for your device, Android may include your progress and settings in the backup in your Google account, so that they come back when you reinstall the game or move to a new phone. We cannot see that backup. To delete the information on your device, clear the game’s data in your device settings or uninstall the game. A copy in your Google backup is managed in your device’s backup settings.</p>
+
+    <h2>What the game sends, and why</h2>
+    <p>The game uses three services of Google Firebase. They send data over encrypted connections. They rely on two more Firebase parts: Firebase Installations, which gives your installation of the game a random identifier, and Firebase Sessions, which tells Crashlytics when you start playing, with your device model and Android version.</p>
+    <ul>
+      <li><strong>Google Analytics for Firebase</strong>: how the game is played, so that we can see which levels are too hard or too easy and where players stop. It receives events from the game (a level started, lost or won, the attempt, moves and time spent, tutorial steps, boosters and coins used, the reward offers you accept, the frame rate), two values we attach to your installation (the highest level you have reached and the version of the game settings), your sessions and how you installed the game, your device model, Android version, app version and language, and a random app-instance identifier. Google works out your approximate location (country, region and city) from your IP address. Google says that for users in the European Union, the United Kingdom and Switzerland, Google Analytics uses the IP address only for this and does not store it.</li>
+      <li><strong>Firebase Crashlytics</strong>: what went wrong when the game crashes, so that we can fix it. It receives the error and where in the game it happened, the state of the game and of your device at that moment (device model, Android version, free memory and disk space), the last few analytics events before the crash, and random installation identifiers.</li>
+      <li><strong>Firebase Remote Config</strong>: the current game settings, such as rewards and difficulty numbers, so that we can adjust them without an update. When the game starts, and when you return to it after 30 minutes or more, it sends a random installation identifier, your country, language and time zone, your Android and app version, when you first opened the game, the highest level you have reached and the version of the settings you have.</li>
+    </ul>
+    <p>None of this includes your name, email address, contacts, photos or precise location. The game does not collect your device’s advertising identifier, and it does not allow Google to use this data to personalize ads.</p>
+    <p>We use this data because we have a legitimate interest in finding and fixing crashes, in making the game better and in adjusting it without updates (Article 6(1)(f) GDPR). We think this does not override your interests, because the data is tied only to random identifiers, gameplay data and crash reports are deleted within months, and nothing is used for advertising.</p>
+    <p>No law or contract requires you to provide this data. The game sends it automatically and has no setting to turn it off (see <a href="#right-to-object">Your right to object</a>). We make no automated decisions about you.</p>
+
+    <h2 id="right-to-object">Your right to object</h2>
+    <p><strong>You can object at any time to our use of your data for analytics, crash reports and game settings.</strong> The simplest way is to uninstall the game. After that it sends nothing more (Google Analytics only notes that it was removed). Clearing the game’s data in your device settings (this also deletes your progress) resets the identifiers above, so data sent afterwards is no longer linked to the data sent before. You can also write to <a href="mailto:support@buziu.games">support@buziu.games</a>.</p>
+
+    <h2>Who receives the data</h2>
+    <p>Google processes the data for us, as our processor, under the <a href="https://firebase.google.com/terms/data-processing-terms">Firebase Data Processing and Security Terms</a> and the Google Analytics terms: Google Ireland Limited (Gordon House, Barrow Street, Dublin 4, Ireland) and Google LLC. Google may process the data in the United States and in other countries where it has facilities. Google LLC is certified under the EU-U.S. Data Privacy Framework, which the European Commission has found to protect personal data adequately, and Google’s terms also include the European Commission’s standard contractual clauses. More: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a>, <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+    <p>We do not share the data with anyone else, and we do not sell it.</p>
+
+    <h2>How long the data is kept</h2>
+    <ul>
+      <li>Analytics events and the app-instance identifier: deleted 2 months after they are collected, in Google’s monthly clean-up (so within about 3 months). Reports that add up all players, without identifiers, are kept longer.</li>
+      <li>Crash reports: 90 days.</li>
+      <li>The random installation identifier: kept by Google until we delete it or close the game’s Firebase project. On its own it records nothing about how you play.</li>
+      <li>On your device: until you uninstall the game or clear its data.</li>
+    </ul>
 
     <h2>Google Play</h2>
     <p>You download Pencil Pileup from Google Play, which Google runs under its own <a href="https://policies.google.com/privacy">Privacy Policy</a>. Google shows us statistics about the game, such as the number of installs, and technical crash reports from devices whose owners have agreed to share diagnostics with Google. Neither tells us who you are. If you leave a review or send feedback through Google Play, we see what you wrote and may see the name on your Google profile.</p>
@@ -36,17 +64,19 @@
 
     <h2>Your rights</h2>
     <p>We follow the European Union’s data protection law, the GDPR. We keep your emails, and testers’ email addresses, because we have a legitimate interest in answering people who write to us and in running the test (Article 6(1)(f) GDPR).</p>
-    <p>You can ask us for a copy of the data we hold about you, ask us to correct or delete it, or ask us to limit how we use it. You can also object to our using it at all. Write to <a href="mailto:support@buziu.games">support@buziu.games</a> and we will answer within one month.</p>
+    <p>You can ask us for a copy of the data we hold about you, ask us to correct or delete it, or ask us to limit how we use it, and you can object to our using it (see <a href="#right-to-object">Your right to object</a>). Write to <a href="mailto:support@buziu.games">support@buziu.games</a> and we will answer within one month.</p>
+    <p>Because the game has no accounts and does not show its identifiers, we usually cannot tell which analytics data and crash reports come from your device (Article 11 GDPR). If you can help us find them, for example with your device model and when a crash happened, we will act on your request. Otherwise they are deleted by the times above.</p>
     <p>If you think we have handled your data wrongly, you can complain to a data protection authority: in Poland the Personal Data Protection Office (UODO, <a href="https://uodo.gov.pl">uodo.gov.pl</a>), or the authority of the country where you live.</p>
 
     <h2>This website</h2>
     <p>This page is hosted on GitHub Pages. We use no cookies and no analytics here. GitHub logs visitors’ IP addresses for security: see <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub’s note on GitHub Pages</a> and the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
 
     <h2>Children</h2>
-    <p>Pencil Pileup is meant for players aged 16 and over and is not directed at children. We do not knowingly collect any information from children; as described above, the game collects none from anyone.</p>
+    <p>Pencil Pileup is meant for players aged 16 and over and is not directed at children. We do not knowingly collect any information from children.</p>
 
     <h2>Changes to this policy</h2>
-    <p>We may add features to the game in future updates, such as advertising or analytics. If an update changes what the game collects, we will publish a new version of this policy on this page before that update is released, with a new effective date. Significant changes will also be mentioned in the update notes on Google Play.</p>
+    <p>We may add features to the game in future updates, such as advertising. If an update changes what the game collects, we will publish a new version of this policy on this page before that update is released, with a new effective date. Significant changes will also be mentioned in the update notes on Google Play.</p>
+    <p>Versions of the game released before this policy sent no data at all (policy of November 26, 2026).</p>
 
     <h2>Contact</h2>
     <p>Nastassia Batura (Buziu Games), <a href="mailto:support@buziu.games">support@buziu.games</a></p>
