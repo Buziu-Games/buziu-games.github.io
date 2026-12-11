@@ -159,7 +159,7 @@ a.home-row:hover .l b { transform: translateX(6px); }
 .policy { background: #fff7ec; color: #2f241b; font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
 .policy-top { background: linear-gradient(90deg, #f47b20, #ff9b40); padding: 14px 16px; }
 .policy-top nav { max-width: 688px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 16px; font: 600 18px/1.2 Fredoka, system-ui, sans-serif; }
-.policy .policy-top a { color: #fff; text-decoration: none; display: inline-flex; align-items: center; gap: 12px; }
+.policy .policy-top a, .policy-top span { color: #fff; text-decoration: none; display: inline-flex; align-items: center; gap: 12px; }
 .policy-top img { width: 40px; height: 40px; border-radius: 10px; box-shadow: 0 0 0 2px rgba(255, 255, 255, .4); }
 .policy .policy-top a:last-child { font-size: 15px; opacity: .9; }
 .policy .policy-top a:hover { text-decoration: underline; }
