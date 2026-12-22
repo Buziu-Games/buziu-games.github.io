@@ -78,6 +78,7 @@ a.home-row:hover .l b { transform: translateX(6px); }
 .home-foot { max-width: 1160px; margin: 0 auto; padding: 50px 0 0; overflow: hidden; }
 .home-links { display: flex; gap: 12px 28px; flex-wrap: wrap; color: #a6a29b; font-size: 15px; }
 .home-links a { color: #f1ede6; }
+.home-who { color: #a6a29b; font-size: 15px; line-height: 1.5; margin: 14px 0 0; }
 /* The letters reach above the word's box (line-height .8), over the links: clicks go through them. */
 .home-word {
   font-size: clamp(120px, 27vw, 380px); font-weight: 800; letter-spacing: -.045em; line-height: .8; margin-top: 30px; user-select: none; pointer-events: none;
@@ -141,6 +142,7 @@ a.home-row:hover .l b { transform: translateX(6px); }
 .game-studio strong { display: block; font-size: 20px; }
 .game-studio span { color: #8a6f57; }
 .game-foot nav { display: flex; gap: 12px 20px; align-items: center; flex-wrap: wrap; font-weight: 600; }
+.game-foot .game-who { flex-basis: 100%; margin: 0; color: #8a6f57; font-size: 15px; line-height: 1.5; }
 .game-foot a { color: #c8620e; }
 .game-foot nav span { color: #a8917b; }
 @media (max-width: 720px) {
@@ -172,6 +174,7 @@ a.home-row:hover .l b { transform: translateX(6px); }
 .policy ul { padding-left: 1.2em; margin: 0 0 14px; }
 .policy li { margin-bottom: 8px; }
 .policy footer { max-width: 720px; margin: 0 auto; padding: 22px 16px 48px; border-top: 2px dashed #ecd9bf; color: #8a6f57; font: 600 16px/1.4 Fredoka, system-ui, sans-serif; }
+.policy footer p { margin: 8px 0 0; font-size: 15px; font-weight: 400; }
 .policy footer a { color: #c8620e; }
 
 /* A phone on its side: a screen under ~520 px tall keeps the heroes' icons small, so the name and the text show */
