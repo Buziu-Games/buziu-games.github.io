@@ -1,5 +1,5 @@
 /* buziu.games: one stylesheet for every page. Each page's <body> has its class: .home (the studio, dark),
-   .game (a game's showcase, in the game's colours), .policy (a game's privacy policy, to read).
+   .game (a game's showcase, in the game's colours), .policy (a game's privacy policy or terms, to read).
    Fonts live on the site (no requests to other servers): Fredoka, the game's font, and Bricolage Grotesque,
    both SIL Open Font License (assets/fonts/OFL-*.txt). */
 
@@ -157,7 +157,7 @@ a.home-row:hover .l b { transform: translateX(6px); }
   .game-foot { margin-top: 48px; flex-direction: column; }
 }
 
-/* ============ .policy: a game's privacy policy (long text to read, in the colours of the game's page) ============ */
+/* ============ .policy: a game's privacy policy or terms (long text to read, in the colours of the game's page) ============ */
 .policy { background: #fff7ec; color: #2f241b; font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
 .policy-top { background: linear-gradient(90deg, #f47b20, #ff9b40); padding: 14px 16px; }
 .policy-top nav { max-width: 688px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 16px; font: 600 18px/1.2 Fredoka, system-ui, sans-serif; }
