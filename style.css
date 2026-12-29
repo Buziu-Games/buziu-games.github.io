@@ -123,13 +123,9 @@ a.home-row:hover .l b { transform: translateX(6px); }
 .game-logo .two { display: none; width: min(300px, 80%); aspect-ratio: 560 / 300; }
 .game-lead span { display: block; text-wrap: balance; }
 .game-lead { font-size: 21px; font-weight: 600; line-height: 1.45; margin: 14px auto 28px; max-width: 520px; text-shadow: 0 2px 0 rgba(160, 64, 0, .35); }
-.game-soon {
-  display: inline-flex; align-items: center; gap: 12px; margin: 0; padding: 12px 26px 12px 20px; border-radius: 18px; text-align: left;
-  background: #1d1712; color: #fff; box-shadow: 0 6px 0 #000, 0 18px 30px -8px rgba(0, 0, 0, .45);
-}
-.game-soon svg { width: 26px; height: 26px; }
-.game-soon span { font-size: 22px; font-weight: 600; line-height: 1.05; }
-.game-soon small { display: block; font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; opacity: .75; }
+/* Google's badge file as it is: the clear space its rules ask for is inside the picture. */
+.game-play { display: inline-block; margin: -12px 0; border-radius: 18px; }
+.game-play img { display: block; width: 248px; height: auto; }
 .game-tags { display: flex; justify-content: center; gap: 8px; margin: 22px 0 0; flex-wrap: wrap; }
 .game-tags span { font-size: 14px; font-weight: 600; padding: 4px 12px; border-radius: 999px; background: rgba(255, 255, 255, .2); }
 .game-shots { display: flex; justify-content: center; align-items: flex-end; gap: clamp(16px, 3vw, 36px); max-width: 1000px; margin: -170px auto 0; padding: 0 16px; position: relative; }
