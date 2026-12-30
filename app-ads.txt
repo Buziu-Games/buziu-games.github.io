@@ -3,6 +3,9 @@ ownerdomain=buziu.games
 # Google AdMob
 google.com, pub-8488234992328865, DIRECT, f08c47fec0942fa0
 
+# Meta Audience Network
+facebook.com, 28810612691948848, DIRECT, c3e20eee3f780d68
+
 # Unity LevelPlay and Unity Ads, the list of 2026-12-22
 unity.com, 113697878, DIRECT, 96cabb5fbdde37a7
 adwmg.com, 159512, RESELLER, c9688a22012618e7
